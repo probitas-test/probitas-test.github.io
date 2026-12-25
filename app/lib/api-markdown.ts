@@ -36,10 +36,10 @@ import { TypeRefCollector } from "./type-references.ts";
 
 /**
  * Get the base URL for the site from environment variable.
- * Falls back to the GitHub Pages URL.
+ * Falls back to its public address.
  */
 function getBaseUrl(): string {
-  return import.meta.env?.BASE_URL_FULL ?? "https://probitas-test.github.io";
+  return import.meta.env?.BASE_URL_FULL ?? "https://probitas.lambdalisue.com";
 }
 
 // ============================================================================
