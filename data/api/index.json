@@ -255,7 +255,7 @@
     {
       "name": "probitas",
       "specifier": "@probitas-test/probitas",
-      "version": "2.0.3",
+      "version": "2.0.6",
       "exportCount": 56,
       "counts": {
         "classes": 6,
@@ -269,7 +269,7 @@
     {
       "name": "reporter",
       "specifier": "@probitas-test/reporter",
-      "version": "0.7.3",
+      "version": "0.7.4",
       "exportCount": 5,
       "counts": {
         "classes": 2,
@@ -283,7 +283,7 @@
     {
       "name": "runner",
       "specifier": "@probitas-test/runner",
-      "version": "0.5.8",
+      "version": "0.5.9",
       "exportCount": 13,
       "counts": {
         "classes": 4,
