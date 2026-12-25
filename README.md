@@ -1,6 +1,6 @@
 # Probitas Documentation
 
-[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://probitas-test.github.io/)
+[![Docs](https://img.shields.io/badge/docs-probitas.lambdalisue.com-blue)](https://probitas.lambdalisue.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 Documentation site for [Probitas](https://github.com/probitas-test/probitas) - a
@@ -120,7 +120,7 @@ This site is deployed to **GitHub Pages** via GitHub Actions.
 2. GitHub Actions runs `just ci`, which builds the site and checks its links
 3. Static files in `dist/` are deployed to GitHub Pages
 
-Live site: https://probitas-test.github.io/
+Live site: https://probitas.lambdalisue.com/
 
 ## License
 

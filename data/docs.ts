@@ -102,7 +102,7 @@ export const siteMetadata = {
   github: "https://github.com/probitas-test/probitas",
   npm: "https://www.npmjs.com/package/@probitas-test/probitas",
   jsr: "https://jsr.io/@probitas/probitas",
-  baseUrl: process.env.BASE_URL ?? "https://probitas-test.github.io/documents",
+  baseUrl: process.env.BASE_URL ?? "https://probitas.lambdalisue.com",
 };
 
 /**
