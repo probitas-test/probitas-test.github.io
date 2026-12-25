@@ -6,6 +6,8 @@ import { siteMetadata } from "../../data/docs.ts";
 import { basePath } from "../lib/path.ts";
 import { themeInitScript } from "./scripts.ts";
 import { Header } from "../components/Header.js";
+import { Analytics, AnalyticsNoScript } from "../components/Analytics.js";
+import { Footer } from "../components/Footer.js";
 import { SearchModal } from "../components/SearchModal.js";
 import { ScrollToTop } from "../components/ScrollToTop.js";
 
@@ -75,17 +77,7 @@ export function Layout(
   return (
     <html lang="en">
       <head>
-        {/* Google Tag Manager */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-KP54C7F4');`,
-          }}
-        />
-        {/* End Google Tag Manager */}
+        <Analytics />
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="description" content={pageDescription} />
@@ -130,18 +122,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body>
-        {/* Google Tag Manager (noscript) */}
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-KP54C7F4"
-            height="0"
-            width="0"
-            style="display:none;visibility:hidden"
-          />
-        </noscript>
-        {/* End Google Tag Manager (noscript) */}
+        <AnalyticsNoScript />
         <Header />
         {children}
+        <Footer />
         <SearchModal />
         <ScrollToTop />
         <script src={basePath("/pagefind/pagefind-ui.js")} />
