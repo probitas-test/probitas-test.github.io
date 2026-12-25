@@ -30,6 +30,8 @@ probitas-test.github.io/
 │   │   ├── api/                 # API page templates
 │   │   └── docs/                # Documentation page templates
 │   ├── components/              # Reusable UI components
+│   │   ├── Analytics.tsx        # Google Tag Manager, in production builds only
+│   │   ├── Footer.tsx           # Global footer with the privacy link
 │   │   ├── Header.tsx           # Global header navigation
 │   │   ├── SearchModal.tsx      # Search modal component
 │   │   ├── ScrollToTop.tsx      # Scroll-to-top button

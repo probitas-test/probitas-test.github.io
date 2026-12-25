@@ -288,6 +288,23 @@ a {
 }
 
 /* ========================================
+   Footer
+   ======================================== */
+.global-footer {
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.global-footer a {
+  color: var(--text-muted);
+}
+
+.global-footer a:hover {
+  color: var(--text-heading);
+}
+
+/* ========================================
    Buttons
    ======================================== */
 .btn {

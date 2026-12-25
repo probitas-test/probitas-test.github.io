@@ -32,7 +32,7 @@ export function Header({ current }: HeaderProps) {
         <i class="ti ti-x icon-close" />
       </button>
       <nav class="header-nav">
-        {docPages.map((doc) => (
+        {docPages.filter((doc) => doc.inHeader !== false).map((doc) => (
           <a
             key={doc.path}
             href={basePath(doc.path)}

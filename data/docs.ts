@@ -15,6 +15,8 @@ export interface DocPage {
   label: string;
   /** Brief description for LLM indexing and SEO */
   description: string;
+  /** Whether the header lists the page (default: true) */
+  inHeader?: boolean;
 }
 
 export const docPages: DocPage[] = [
@@ -80,6 +82,14 @@ export const docPages: DocPage[] = [
     label: "Configuration",
     description:
       "Configuration options for timeouts, retries, and customization",
+  },
+  {
+    path: "/docs/privacy",
+    file: "./docs/privacy.md",
+    title: "Privacy",
+    label: "Privacy",
+    description: "What this website measures about a visit, and how to refuse it",
+    inHeader: false,
   },
 ];
 
