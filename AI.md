@@ -91,7 +91,7 @@ See `probitas <command> -h` for detailed CLI options.
 ## Links
 
 - Claude Code plugin: https://github.com/probitas-test/claude-plugins
-- Probitas documentation: https://probitas-test.github.io/documents
+- Probitas documentation: https://probitas-test.github.io/
 - Probitas repository: https://github.com/probitas-test/probitas
 - npm package: https://www.npmjs.com/package/@probitas-test/probitas
 - JSR package: https://jsr.io/@probitas/probitas

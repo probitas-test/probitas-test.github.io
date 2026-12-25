@@ -11,7 +11,7 @@ export default createRoute(async (c) => {
   const content = await MarkdownDocFromFile(
     "./docs/overview.md",
     "Overview",
-    "/docs/",
+    "/docs",
     "Introduction to Probitas, quick start, and core concepts",
   );
   return c.html(content);
