@@ -87,7 +87,7 @@
     {
       "name": "client-mongodb",
       "specifier": "@probitas-test/client-mongodb",
-      "version": "0.6.2",
+      "version": "0.7.0",
       "exportCount": 51,
       "counts": {
         "classes": 7,
@@ -241,7 +241,7 @@
     {
       "name": "expect",
       "specifier": "@probitas-test/expect",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "exportCount": 331,
       "counts": {
         "classes": 28,
@@ -255,7 +255,7 @@
     {
       "name": "probitas",
       "specifier": "@probitas-test/probitas",
-      "version": "2.0.3",
+      "version": "2.0.6",
       "exportCount": 56,
       "counts": {
         "classes": 6,
@@ -269,7 +269,7 @@
     {
       "name": "reporter",
       "specifier": "@probitas-test/reporter",
-      "version": "0.7.3",
+      "version": "0.7.5",
       "exportCount": 5,
       "counts": {
         "classes": 2,
@@ -283,7 +283,7 @@
     {
       "name": "runner",
       "specifier": "@probitas-test/runner",
-      "version": "0.5.8",
+      "version": "0.5.9",
       "exportCount": 13,
       "counts": {
         "classes": 4,
